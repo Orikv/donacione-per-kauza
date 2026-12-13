@@ -107,7 +107,29 @@ nav a:hover {
 .shiko-me-shume:hover {
     text-decoration: underline;
 }
+/* Statistika te Ballina */
+.statistika {
+    padding: 20px 40px;
+    text-align: center;
+}
 
+.statistika-lista {
+    display: flex;
+    gap: 25px;
+}
+
+.statistika-item {
+    flex: 1;
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.statistika-item h3 {
+    color: #2e7d32;
+    font-size: 32px;
+    margin: 0;
+}
 
 .misioni,
 .si-funksionon,
