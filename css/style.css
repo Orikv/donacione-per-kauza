@@ -108,7 +108,47 @@ nav a:hover {
     text-decoration: underline;
 }
 
-/* Footer */
+
+.misioni,
+.si-funksionon,
+.kontakti {
+    padding: 20px 40px;
+}
+
+.hapat {
+    display: flex;
+    gap: 25px;
+}
+
+.hapi {
+    flex: 1;
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* Format */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
+}
+
+input,
+select,
+textarea {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+
+button.btn {
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
 footer {
     text-align: center;
     background-color: #2e7d32;
