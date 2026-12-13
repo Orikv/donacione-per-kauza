@@ -189,6 +189,14 @@ button.btn {
 .forma-faqe a {
     color: #2e7d32;
 }
+.opsionet {
+    display: flex;
+    gap: 20px;
+}
+
+.forma-faqe form p {
+    margin: 0;
+}
 footer {
   text-align: center;
   background-color: #2e7d32;
