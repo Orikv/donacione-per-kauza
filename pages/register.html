@@ -1,83 +1,87 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="sq">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>DhuroTani - Register</title>
-    <link rel="stylesheet" href="../css/style.css">
-</head>
-<body>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
     <header>
-        <h1>DhuroTani</h1>
-        <nav>
-            <ul>
-                <li><a href="../index.html">Ballina</a></li>
-                <li><a href="kauzat.html">Kauzat</a></li>
-                <li><a href="rreth-nesh.html">Rreth nesh</a></li>
-                <li><a href="login.html">Login</a></li>
-                <li><a href="register.html">Register</a></li>
-            </ul>
-        </nav>
+      <h1>DhuroTani</h1>
+      <nav>
+        <ul>
+          <li><a href="../index.html">Ballina</a></li>
+          <li><a href="kauzat.html">Kauzat</a></li>
+          <li><a href="rreth-nesh.html">Rreth nesh</a></li>
+          <li><a href="login.html">Login</a></li>
+          <li><a href="register.html">Register</a></li>
+        </ul>
+      </nav>
     </header>
 
     <main>
-        <section class="forma-faqe">
-            <h2>Regjistrohu</h2>
-            <form>
-                <label for="emri">Emri dhe mbiemri</label>
-                <input type="text" id="emri" name="emri" required>
+      <section class="forma-faqe">
+        <h2>Regjistrohu</h2>
+        <form>
+          <label for="emri">Emri dhe mbiemri</label>
+          <input type="text" id="emri" name="emri" required />
 
-                <label for="email">Email</label>
-                <input type="email" id="email" name="email" required>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required />
 
-                <label for="password">Fjalëkalimi</label>
-                <input type="password" id="password" name="password" required>
+          <label for="password">Fjalëkalimi</label>
+          <div class="password-fusha">
+            <input type="password" id="password" name="password" required />
+            <button type="button" id="shfaq-password">Shfaq</button>
+          </div>
 
-                <label for="konfirmo">Konfirmo fjalëkalimin</label>
-                <input type="password" id="konfirmo" name="konfirmo" required>
+          <label for="konfirmo">Konfirmo fjalëkalimin</label>
+          <input type="password" id="konfirmo" name="konfirmo" required />
 
-                <label for="qyteti">Qyteti</label>
-                <select id="qyteti" name="qyteti">
-                    <option value="">-- Zgjidh qytetin --</option>
-                    <option value="prishtine">Prishtinë</option>
-                    <option value="prizren">Prizren</option>
-                    <option value="peje">Pejë</option>
-                    <option value="gjakove">Gjakovë</option>
-                    <option value="ferizaj">Ferizaj</option>
-                    <option value="mitrovice">Mitrovicë</option>
-                    <option value="gjilan">Gjilan</option>
-                </select>
+          <label for="qyteti">Qyteti</label>
+          <select id="qyteti" name="qyteti">
+            <option value="">-- Zgjidh qytetin --</option>
+            <option value="prishtine">Prishtinë</option>
+            <option value="prizren">Prizren</option>
+            <option value="peje">Pejë</option>
+            <option value="gjakove">Gjakovë</option>
+            <option value="ferizaj">Ferizaj</option>
+            <option value="mitrovice">Mitrovicë</option>
+            <option value="gjilan">Gjilan</option>
+          </select>
 
-                <p>Lloji i llogarisë</p>
-                <div class="opsionet">
-                    <label>
-                        <input type="radio" name="lloji" value="donator" checked>
-                        Donator
-                    </label>
-                    <label>
-                        <input type="radio" name="lloji" value="organizate">
-                        Organizatë
-                    </label>
-                </div>
+          <p>Lloji i llogarisë</p>
+          <div class="opsionet">
+            <label>
+              <input type="radio" name="lloji" value="donator" checked />
+              Donator
+            </label>
+            <label>
+              <input type="radio" name="lloji" value="organizate" />
+              Organizatë
+            </label>
+          </div>
 
-                <label>
-                    <input type="checkbox" name="njoftime">
-                    Dua të marr njoftime për kauzat e reja
-                </label>
+          <label>
+            <input type="checkbox" name="njoftime" />
+            Dua të marr njoftime për kauzat e reja
+          </label>
 
-                <label>
-                    <input type="checkbox" name="kushtet" required>
-                    Pranoj kushtet e përdorimit
-                </label>
+          <label>
+            <input type="checkbox" name="kushtet" required />
+            Pranoj kushtet e përdorimit
+          </label>
 
-                <button type="submit" class="btn">Regjistrohu</button>
-            </form>
-            <p>Ke llogari? <a href="login.html">Kyçu këtu</a></p>
-        </section>
+          <button type="submit" class="btn">Regjistrohu</button>
+        </form>
+        <p>Ke llogari? <a href="login.html">Kyçu këtu</a></p>
+      </section>
     </main>
 
     <footer>
-        <p>DhuroTani.</p>
+      <p>DhuroTani.</p>
     </footer>
-</body>
+    <script src="../js/password.js"></script>
+  </body>
 </html>

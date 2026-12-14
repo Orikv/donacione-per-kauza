@@ -1,48 +1,52 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="sq">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>DhuroTani - Login</title>
-    <link rel="stylesheet" href="../css/style.css">
-</head>
-<body>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
     <header>
-        <h1>DhuroTani</h1>
-        <nav>
-            <ul>
-                <li><a href="../index.html">Ballina</a></li>
-                <li><a href="kauzat.html">Kauzat</a></li>
-                <li><a href="rreth-nesh.html">Rreth nesh</a></li>
-                <li><a href="login.html">Login</a></li>
-                <li><a href="register.html">Register</a></li>
-            </ul>
-        </nav>
+      <h1>DhuroTani</h1>
+      <nav>
+        <ul>
+          <li><a href="../index.html">Ballina</a></li>
+          <li><a href="kauzat.html">Kauzat</a></li>
+          <li><a href="rreth-nesh.html">Rreth nesh</a></li>
+          <li><a href="login.html">Login</a></li>
+          <li><a href="register.html">Register</a></li>
+        </ul>
+      </nav>
     </header>
 
     <main>
-        <section class="forma-faqe">
-            <h2>Kyçu</h2>
-            <form>
-                <label for="email">Email</label>
-                <input type="email" id="email" name="email" required>
+      <section class="forma-faqe">
+        <h2>Kyçu</h2>
+        <form>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required />
 
-                <label for="password">Fjalëkalimi</label>
-                <input type="password" id="password" name="password" required>
+          <label for="password">Fjalëkalimi</label>
+          <div class="password-fusha">
+            <input type="password" id="password" name="password" required />
+            <button type="button" id="shfaq-password">Shfaq</button>
+          </div>
 
-                <label>
-                    <input type="checkbox" name="me-mbaj-mend">
-                    Më mbaj mend
-                </label>
+          <label>
+            <input type="checkbox" name="me-mbaj-mend" />
+            Më mbaj mend
+          </label>
 
-                <button type="submit" class="btn">Kyçu</button>
-            </form>
-            <p>Nuk ke llogari? <a href="register.html">Regjistrohu këtu</a></p>
-        </section>
+          <button type="submit" class="btn">Kyçu</button>
+        </form>
+        <p>Nuk ke llogari? <a href="register.html">Regjistrohu këtu</a></p>
+      </section>
     </main>
 
     <footer>
-        <p>DhuroTani.</p>
+      <p>DhuroTani.</p>
     </footer>
-</body>
+    <script src="../js/password.js"></script>
+  </body>
 </html>

@@ -193,7 +193,22 @@ button.btn {
     display: flex;
     gap: 20px;
 }
+.password-fusha {
+    display: flex;
+    gap: 5px;
+}
 
+.password-fusha input {
+    flex: 1;
+}
+
+.password-fusha button {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #e8f5e9;
+    cursor: pointer;
+}
 .forma-faqe form p {
     margin: 0;
 }
